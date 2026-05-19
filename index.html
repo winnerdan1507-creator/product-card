@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Card</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <article class="product-card">
+      <div class="product-image-wrapper">
+        <div class="product-badge">New Arrival</div>
+        <img 
+          src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" 
+          alt="Nike Air Max Pro - Crimson red running shoes on gradient background"
+          class="product-image"
+        >
+        <div class="image-overlay"></div>
+      </div>
+      
+      <div class="product-content">
+        <span class="product-category">Footwear</span>
+        <h2 class="product-title">Nike Air Max Pro</h2>
+        <p class="product-description">
+          Engineered for performance with responsive cushioning and breathable mesh upper. 
+          Designed to elevate your run with unmatched comfort and style.
+        </p>
+        
+        <div class="product-footer">
+          <div class="price-group">
+            <span class="price-current">$189.00</span>
+            <span class="price-original">$249.00</span>
+          </div>
+          
+          <div class="rating" aria-label="4.8 out of 5 stars">
+            <svg class="star-icon" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <span class="rating-value">4.8</span>
+            <span class="rating-count">(128)</span>
+          </div>
+        </div>
+        
+        <div class="color-options">
+          <span class="color-label">Color:</span>
+          <div class="color-swatches">
+            <button class="color-swatch active" style="--swatch-color: #e63946" aria-label="Crimson" data-color="crimson"></button>
+            <button class="color-swatch" style="--swatch-color: #1d3557" aria-label="Navy" data-color="navy"></button>
+            <button class="color-swatch" style="--swatch-color: #f4f4f4" aria-label="White" data-color="white"></button>
+            <button class="color-swatch" style="--swatch-color: #2d2d2d" aria-label="Black" data-color="black"></button>
+          </div>
+        </div>
+        
+        <button class="add-to-cart" id="addToCart">
+          <span class="btn-text">Add to Cart</span>
+          <span class="btn-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="m1 1 4 0 2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+          </span>
+          <span class="btn-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </article>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
